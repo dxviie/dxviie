@@ -2,7 +2,7 @@
 
 ![site screenshot](/assets/d17e-dev-screenshot-2601.png)
 
-![Metrics](https://raw.githubusercontent.com/dxviie/dxviie/5e22d7dab962cad5b44e7914acabd5f03cb0dc2d/github-metrics.svg)
+![Metrics](https://raw.githubusercontent.com/dxviie/dxviie/726b2acc962671fa7babd6d94b3a9149896b289e/github-metrics.svg)
 
 <p align="center">
   <a href="https://d17e.dev">
